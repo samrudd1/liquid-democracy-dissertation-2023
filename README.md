@@ -1,3 +1,16 @@
+﻿> # 📜 Archival snapshot — original dissertation prototype (2023)
+>
+> This repository preserves the **original Master's dissertation prototype** of the
+> Liquid Democracy voting platform, exactly as it stood before the 2026
+> professional-grade overhaul. It is **read-only and not maintained**; do not deploy it.
+>
+> Secrets were redacted from the entire commit history with `git-filter-repo`
+> (Firebase web API key, GCP project id/number, and the hardcoded PGP passphrase —
+> all marked `REDACTED`/placeholder). Everything else is untouched, including the
+> original commit history below this point.
+>
+> The actively-developed successor lives at
+> [samrudd1/LiquidDemocracyVotingPrototype](https://github.com/samrudd1/LiquidDemocracyVotingPrototype).
 This repo contains the source code created for a prototype of a voting platform that uses the paradigm of liquid democracy.
 
 The voting platform allows users to create and join groups, where they can then participate in elections.
